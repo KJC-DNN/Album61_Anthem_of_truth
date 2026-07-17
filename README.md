@@ -1,9 +1,9 @@
-# Album 61 - Christ's Victory over Cultural deception and Spiritual darkness
+# Album 61 - Anthem of truth
 
+## Christ's Victory over Cultural deception and Spiritual darkness
 Album 61 is a Christian thematic concept album confronting cultural deception and spiritual darkness with a Heavenly response: worship, truth, and the victory of Jesus Christ. The songs move between cinematic, electronic, and folk-inflected styles, pairing modern imagery (digital algorithms, memetics, deepfakes, anomalous archives) with biblical motifs (heavenly host, New Jerusalem, the Lamb) to call listeners from confusion to repentance and faith in Christ’s light.
 
 ## TRACK LIST
-
 Song 01 - Secure, Contain, Protect (SCP-themed anthem)
 
 Song 02 - Celestial Anthem of Divine Tru 
